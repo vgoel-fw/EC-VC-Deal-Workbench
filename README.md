@@ -1,6 +1,6 @@
-# Deal Workbench — synthetic developer edition
+# Deal Workbench
 
-The complete **implemented local prototype**, packaged as source rather than a matter-specific HTML file. The three connected tools are the Deal Turn Constructor, Consent Compiler, and Closing Exception Desk. All included examples are invented. No client documents, source excerpts, original deal values, source-document fingerprints, work snapshots, credentials, repository remotes or Git history are included.
+The complete **implemented local prototype** - the three connected tools are the Deal Turn Constructor, Consent Compiler, and Closing Exception Desk. All included examples are invented. No client documents, source excerpts, original deal values, source-document fingerprints, work snapshots, credentials, repository remotes or Git history are included.
 
 **AI-oriented, not falsely connected:** the primary workflow prepares a source-bounded Legora analysis job, imports a typed result, validates source/version/span provenance and freshness, then requires a lawyer decision. The synthetic output button demonstrates that contract without calling a model. Provider access, backend authorization, a live Word add-in and document-management integration are not implemented.
 
