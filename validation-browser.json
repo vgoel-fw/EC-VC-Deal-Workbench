@@ -1,0 +1,78 @@
+{
+  "method": "Newly executed synthetic-data browser journeys; no live provider call, Word application session or real-lawyer productivity measurement.",
+  "journeys": 17,
+  "passed": 17,
+  "failed": 0,
+  "pageErrors": [],
+  "externalRequests": [],
+  "results": [
+    {
+      "name": "01 / AI-oriented entry clearly discloses synthetic data and no live connection",
+      "status": "PASS"
+    },
+    {
+      "name": "02 / Prepared Legora job contains only current synthetic context and a critique step",
+      "status": "PASS"
+    },
+    {
+      "name": "03 / Synthetic output example is applied but not called real AI or approved work",
+      "status": "PASS"
+    },
+    {
+      "name": "04 / Invalid analysis source is rejected without replacing the candidate",
+      "status": "PASS"
+    },
+    {
+      "name": "05 / Valid manual result passes provenance only and carries explicit provenance",
+      "status": "PASS"
+    },
+    {
+      "name": "06 / Human review and current candidate carry into the consent construction",
+      "status": "PASS"
+    },
+    {
+      "name": "07 / A version-only change invalidates the approval",
+      "status": "PASS"
+    },
+    {
+      "name": "08 / Source exclusion invalidates the analysis and removes that source from the next job",
+      "status": "PASS"
+    },
+    {
+      "name": "09 / Approval models enforce strict-majority and supplied dilution basis",
+      "status": "PASS"
+    },
+    {
+      "name": "10 / Word-compatible review export is real RTF and not a redline claim",
+      "status": "PASS"
+    },
+    {
+      "name": "11 / Closing receipt requires owner and evidence, not completion",
+      "status": "PASS"
+    },
+    {
+      "name": "12 / Each closing has an isolated evidence ledger",
+      "status": "PASS"
+    },
+    {
+      "name": "13 / Snapshot round trip clears completion/evidence assertions",
+      "status": "PASS"
+    },
+    {
+      "name": "14 / Accepted risk remains visible with an evidence-backed disposition",
+      "status": "PASS"
+    },
+    {
+      "name": "15 / Early-stage rollback withholds later material from AI jobs",
+      "status": "PASS"
+    },
+    {
+      "name": "16 / Untrusted input stays text and feedback does not silently copy it",
+      "status": "PASS"
+    },
+    {
+      "name": "17 / Mobile viewport has no horizontal page overflow",
+      "status": "PASS"
+    }
+  ]
+}

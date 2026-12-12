@@ -1,0 +1,25 @@
+{
+  "edition": "Synthetic developer edition",
+  "coreAndContractTests": {
+    "total": 125,
+    "passed": 125,
+    "failed": 0
+  },
+  "browser": {
+    "journeys": 17,
+    "passed": 17,
+    "failed": 0,
+    "pageErrors": 0,
+    "externalHTTPRequests": 0
+  },
+  "privateComparisonScreen": {
+    "performed": true,
+    "issues": 0
+  },
+  "standaloneBuild": {
+    "file": "dist/index.html",
+    "bytes": 76260,
+    "sha256": "e3e88c63c713d03610f4525a4242ff45165567d05a7271088b8244a3bf496df4"
+  },
+  "scope": "New synthetic software and provenance-contract checks; not live AI extraction quality, native Word application tests, real-lawyer productivity, exhaustive security or legal correctness."
+}
