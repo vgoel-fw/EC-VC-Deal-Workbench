@@ -1,0 +1,290 @@
+{
+  "schema": "workbench.synthetic-fixtures/v1",
+  "datasetId": "synthetic-workbench-v1",
+  "allSynthetic": true,
+  "notice": "All names, values, wording, dates and scenarios in this file are invented for software testing. They are not legal authority, firm policy or market terms.",
+  "defaultAsOf": "2030-01-31",
+  "profiles": [
+    {
+      "id": "demo-a",
+      "label": "Synthetic Series A",
+      "round": "A",
+      "jurisdiction": "EXAMPLE-US",
+      "allSynthetic": true,
+      "governanceSource": "demo-a-governance",
+      "draftSource": "demo-a-draft",
+      "awardSource": "demo-a-plan",
+      "letterSource": "demo-a-letter",
+      "ruleExamples": {
+        "boardSize": 3,
+        "feeCap": 8000,
+        "informationThreshold": 75000,
+        "awardLimit": 1500
+      }
+    },
+    {
+      "id": "demo-b",
+      "label": "Synthetic Series B",
+      "round": "B",
+      "jurisdiction": "EXAMPLE-US",
+      "allSynthetic": true,
+      "governanceSource": "demo-b-governance",
+      "draftSource": "demo-b-draft",
+      "awardSource": "demo-b-plan",
+      "letterSource": "demo-b-letter",
+      "ruleExamples": {
+        "boardSize": 4,
+        "feeCap": 12000,
+        "informationThreshold": 180000,
+        "awardLimit": 2500
+      }
+    },
+    {
+      "id": "demo-c",
+      "label": "Synthetic Series C",
+      "round": "C",
+      "jurisdiction": "EXAMPLE-US",
+      "allSynthetic": true,
+      "governanceSource": "demo-c-governance",
+      "draftSource": "demo-c-draft",
+      "awardSource": "demo-c-plan",
+      "letterSource": "demo-c-letter",
+      "ruleExamples": {
+        "boardSize": 6,
+        "feeCap": 16000,
+        "informationThreshold": 260000,
+        "awardLimit": 4500
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "demo-a-governance",
+      "profile": "demo-a",
+      "title": "Synthetic current governance",
+      "classification": "synthetic-example",
+      "availableStage": "intake",
+      "knownAt": "2030-01-01",
+      "hash": "842c29ef8d1851793593ffc36f2a395d88e409bbf9d435a76aad36def0803adc",
+      "spans": [
+        {
+          "id": "g1",
+          "text": "Invented example: the board has 3 directors. A proposed change requires review of the governing documents and approving parties."
+        },
+        {
+          "id": "g2",
+          "text": "Invented example: the ordinary information eligibility threshold is 75,000 qualifying shares. Exceptions must be identified separately."
+        }
+      ],
+      "allSynthetic": true
+    },
+    {
+      "id": "demo-a-draft",
+      "profile": "demo-a",
+      "title": "Synthetic financing draft",
+      "classification": "synthetic-example",
+      "availableStage": "first-draft",
+      "knownAt": "2030-01-02",
+      "hash": "182a1c72dd1434888b247657b90a167fbf4c97b603fa0796a8465ef3fa991c44",
+      "spans": [
+        {
+          "id": "d1",
+          "text": "Invented example: the proposed expense cap is 8,000 currency units. Payment timing and payee remain to be agreed."
+        },
+        {
+          "id": "d2",
+          "text": "Invented example: the share price and final purchaser allocation are not provided."
+        },
+        {
+          "id": "d3",
+          "text": "Invented example: conversion depends on the event and consents specified in each instrument. Neither signing this draft nor this example proves conversion."
+        }
+      ],
+      "allSynthetic": true
+    },
+    {
+      "id": "demo-a-letter",
+      "profile": "demo-a",
+      "title": "Synthetic information exception",
+      "classification": "synthetic-example",
+      "availableStage": "negotiation",
+      "knownAt": "2030-01-03",
+      "hash": "1f74ff2926cdeb1f81b5c0875655ae968d7330500cedf00a2e242175d6d93d28",
+      "spans": [
+        {
+          "id": "l1",
+          "text": "Invented example: a separately identified investor receives a specified report under a narrow letter. No participation, board-attendance or other rights are implied."
+        }
+      ],
+      "allSynthetic": true
+    },
+    {
+      "id": "demo-a-plan",
+      "profile": "demo-a",
+      "title": "Synthetic award recommendation",
+      "classification": "synthetic-example",
+      "availableStage": "signing",
+      "knownAt": "2030-01-04",
+      "hash": "65c68e062b6898bf0aec164b8afa883e884780b28a6d09e6770919115e357df8",
+      "spans": [
+        {
+          "id": "p1",
+          "text": "Invented example: an award recommendation may cover up to 1,500 units, subject to the actual plan, approvals and agreed terms. A recommendation is not a grant."
+        }
+      ],
+      "allSynthetic": true
+    },
+    {
+      "id": "demo-b-governance",
+      "profile": "demo-b",
+      "title": "Synthetic current governance",
+      "classification": "synthetic-example",
+      "availableStage": "intake",
+      "knownAt": "2030-01-01",
+      "hash": "af4ab67f354e98bc952a9238a2836a89076a83cdb34910ddc589b27e362e834c",
+      "spans": [
+        {
+          "id": "g1",
+          "text": "Invented example: the board has 4 directors. A proposed change requires review of the governing documents and approving parties."
+        },
+        {
+          "id": "g2",
+          "text": "Invented example: the ordinary information eligibility threshold is 180,000 qualifying shares. Exceptions must be identified separately."
+        }
+      ],
+      "allSynthetic": true
+    },
+    {
+      "id": "demo-b-draft",
+      "profile": "demo-b",
+      "title": "Synthetic financing draft",
+      "classification": "synthetic-example",
+      "availableStage": "first-draft",
+      "knownAt": "2030-01-02",
+      "hash": "ac566cfc4d1b48ad67a52ad4acaa9772bb0383dd3bde303efb1c977627aa0d4b",
+      "spans": [
+        {
+          "id": "d1",
+          "text": "Invented example: the proposed expense cap is 12,000 currency units. Payment timing and payee remain to be agreed."
+        },
+        {
+          "id": "d2",
+          "text": "Invented example: the share price and final purchaser allocation are not provided."
+        },
+        {
+          "id": "d3",
+          "text": "Invented example: conversion depends on the event and consents specified in each instrument. Neither signing this draft nor this example proves conversion."
+        }
+      ],
+      "allSynthetic": true
+    },
+    {
+      "id": "demo-b-letter",
+      "profile": "demo-b",
+      "title": "Synthetic information exception",
+      "classification": "synthetic-example",
+      "availableStage": "negotiation",
+      "knownAt": "2030-01-03",
+      "hash": "1f74ff2926cdeb1f81b5c0875655ae968d7330500cedf00a2e242175d6d93d28",
+      "spans": [
+        {
+          "id": "l1",
+          "text": "Invented example: a separately identified investor receives a specified report under a narrow letter. No participation, board-attendance or other rights are implied."
+        }
+      ],
+      "allSynthetic": true
+    },
+    {
+      "id": "demo-b-plan",
+      "profile": "demo-b",
+      "title": "Synthetic award recommendation",
+      "classification": "synthetic-example",
+      "availableStage": "signing",
+      "knownAt": "2030-01-04",
+      "hash": "e9df397b82b74b937adc9f30ceab942bcf4eb88ed1f6876fd174e8b52608f92c",
+      "spans": [
+        {
+          "id": "p1",
+          "text": "Invented example: an award recommendation may cover up to 2,500 units, subject to the actual plan, approvals and agreed terms. A recommendation is not a grant."
+        }
+      ],
+      "allSynthetic": true
+    },
+    {
+      "id": "demo-c-governance",
+      "profile": "demo-c",
+      "title": "Synthetic current governance",
+      "classification": "synthetic-example",
+      "availableStage": "intake",
+      "knownAt": "2030-01-01",
+      "hash": "94dfb0fd36b111c940e3f33d537b558bfa5377e00b27beda3fbb03dc62b1cfb4",
+      "spans": [
+        {
+          "id": "g1",
+          "text": "Invented example: the board has 6 directors. A proposed change requires review of the governing documents and approving parties."
+        },
+        {
+          "id": "g2",
+          "text": "Invented example: the ordinary information eligibility threshold is 260,000 qualifying shares. Exceptions must be identified separately."
+        }
+      ],
+      "allSynthetic": true
+    },
+    {
+      "id": "demo-c-draft",
+      "profile": "demo-c",
+      "title": "Synthetic financing draft",
+      "classification": "synthetic-example",
+      "availableStage": "first-draft",
+      "knownAt": "2030-01-02",
+      "hash": "327891d748d84bd9847a0c45036814b18679ed323632519599e5597432a07ade",
+      "spans": [
+        {
+          "id": "d1",
+          "text": "Invented example: the proposed expense cap is 16,000 currency units. Payment timing and payee remain to be agreed."
+        },
+        {
+          "id": "d2",
+          "text": "Invented example: the share price and final purchaser allocation are not provided."
+        },
+        {
+          "id": "d3",
+          "text": "Invented example: conversion depends on the event and consents specified in each instrument. Neither signing this draft nor this example proves conversion."
+        }
+      ],
+      "allSynthetic": true
+    },
+    {
+      "id": "demo-c-letter",
+      "profile": "demo-c",
+      "title": "Synthetic information exception",
+      "classification": "synthetic-example",
+      "availableStage": "negotiation",
+      "knownAt": "2030-01-03",
+      "hash": "1f74ff2926cdeb1f81b5c0875655ae968d7330500cedf00a2e242175d6d93d28",
+      "spans": [
+        {
+          "id": "l1",
+          "text": "Invented example: a separately identified investor receives a specified report under a narrow letter. No participation, board-attendance or other rights are implied."
+        }
+      ],
+      "allSynthetic": true
+    },
+    {
+      "id": "demo-c-plan",
+      "profile": "demo-c",
+      "title": "Synthetic award recommendation",
+      "classification": "synthetic-example",
+      "availableStage": "signing",
+      "knownAt": "2030-01-04",
+      "hash": "8eb077f502630e2d64c7683080cdfb8a3893776ec2e2d89b8519466fa97646a0",
+      "spans": [
+        {
+          "id": "p1",
+          "text": "Invented example: an award recommendation may cover up to 4,500 units, subject to the actual plan, approvals and agreed terms. A recommendation is not a grant."
+        }
+      ],
+      "allSynthetic": true
+    }
+  ]
+}
