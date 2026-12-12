@@ -1,0 +1,3 @@
+#!/bin/sh
+# Opt-in local safeguard; not a substitute for staged-content and policy review.
+node scripts/audit.cjs || exit 1
