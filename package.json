@@ -1,0 +1,17 @@
+{
+  "name":"deal-workbench",
+  "version":"0.3.0",
+  "description":"AI-oriented legal workflow prototype with synthetic examples only",
+  "private":true,
+  "license":"UNLICENSED",
+  "engines":{"node":">=20"},
+  "scripts":{
+    "build":"node scripts/build.cjs",
+    "start":"node scripts/serve.cjs",
+    "test":"node --test tests/core.test.cjs tests/ai.test.cjs tests/privacy.test.cjs",
+    "test:browser":"node tests/browser.test.cjs",
+    "audit:data":"node scripts/audit.cjs",
+    "verify":"npm run build && npm test && npm run audit:data"
+  },
+  "devDependencies":{"playwright":"1.64.1"}
+}
